@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/zo-haib/dsa-problems/tree/master/0009-palindrome-number) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/zo-haib/dsa-problems/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Sliding Window
 |  |
