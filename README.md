@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/zo-haib/dsa-problems/tree/master/2295-replace-elements-in-an-array) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/zo-haib/dsa-problems/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/zo-haib/dsa-problems/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3719-longest-balanced-subarray-i](https://github.com/zo-haib/dsa-problems/tree/master/3719-longest-balanced-subarray-i) |
 ## Math
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/zo-haib/dsa-problems/tree/master/2295-replace-elements-in-an-array) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/zo-haib/dsa-problems/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3719-longest-balanced-subarray-i](https://github.com/zo-haib/dsa-problems/tree/master/3719-longest-balanced-subarray-i) |
 ## Divide and Conquer
 |  |
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0700-search-in-a-binary-search-tree](https://github.com/zo-haib/dsa-problems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/zo-haib/dsa-problems/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0897-increasing-order-search-tree](https://github.com/zo-haib/dsa-problems/tree/master/0897-increasing-order-search-tree) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/zo-haib/dsa-problems/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Binary Tree
 |  |
 | ------- |
@@ -112,4 +115,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/zo-haib/dsa-problems/tree/master/3884-first-matching-character-from-both-ends) |
+## Greedy
+|  |
+| ------- |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/zo-haib/dsa-problems/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+## Sorting
+|  |
+| ------- |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/zo-haib/dsa-problems/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 <!---LeetCode Topics End-->
