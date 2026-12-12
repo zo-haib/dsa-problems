@@ -16,12 +16,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/zo-haib/dsa-problems/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/zo-haib/dsa-problems/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3719-longest-balanced-subarray-i](https://github.com/zo-haib/dsa-problems/tree/master/3719-longest-balanced-subarray-i) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/zo-haib/dsa-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Math
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/zo-haib/dsa-problems/tree/master/0009-palindrome-number) |
 | [3360-stone-removal-game](https://github.com/zo-haib/dsa-problems/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/zo-haib/dsa-problems/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/zo-haib/dsa-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -119,8 +121,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/zo-haib/dsa-problems/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/zo-haib/dsa-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/zo-haib/dsa-problems/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/zo-haib/dsa-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
