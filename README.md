@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0257-binary-tree-paths](https://github.com/zo-haib/dsa-problems/tree/master/0257-binary-tree-paths) |
+| [1844-replace-all-digits-with-characters](https://github.com/zo-haib/dsa-problems/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/zo-haib/dsa-problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/zo-haib/dsa-problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
