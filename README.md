@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/zo-haib/dsa-problems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0278-first-bad-version](https://github.com/zo-haib/dsa-problems/tree/master/0278-first-bad-version) |
 | [0700-search-in-a-binary-search-tree](https://github.com/zo-haib/dsa-problems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/zo-haib/dsa-problems/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0897-increasing-order-search-tree](https://github.com/zo-haib/dsa-problems/tree/master/0897-increasing-order-search-tree) |
@@ -128,4 +129,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/zo-haib/dsa-problems/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/zo-haib/dsa-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/zo-haib/dsa-problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
