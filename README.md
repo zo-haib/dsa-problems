@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0257-binary-tree-paths](https://github.com/zo-haib/dsa-problems/tree/master/0257-binary-tree-paths) |
+| [1796-second-largest-digit-in-a-string](https://github.com/zo-haib/dsa-problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/zo-haib/dsa-problems/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/zo-haib/dsa-problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/zo-haib/dsa-problems/tree/master/3884-first-matching-character-from-both-ends) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/zo-haib/dsa-problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/zo-haib/dsa-problems/tree/master/2295-replace-elements-in-an-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/zo-haib/dsa-problems/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3719-longest-balanced-subarray-i](https://github.com/zo-haib/dsa-problems/tree/master/3719-longest-balanced-subarray-i) |
